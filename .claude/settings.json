@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python >/dev/null 2>&1 && python -c 'import sys' >/dev/null 2>&1; then PY=python; else PY=python3; fi; \"$PY\" \"$CLAUDE_PROJECT_DIR/.claude/hooks/daily_log.py\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -8,3 +8,9 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Claude Code: パソコンごとの記録状態・ログ
+.claude/hooks/.state.json
+.claude/hooks/daily_log.err
+.claude/hooks/__pycache__/
+.claude/settings.local.json
