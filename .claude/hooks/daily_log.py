@@ -219,7 +219,7 @@ def main():
     r = git("push", "-q")
     if r.returncode != 0:
         # もう一方のパソコンが先にプッシュしていたら、取り込んでから再度プッシュ
-        if git("pull", "--rebase", "-q").returncode == 0:
+        if git("pull", "--rebase", "--autostash", "-q").returncode == 0:
             r = git("push", "-q")
         if r.returncode != 0:
             raise RuntimeError("push失敗（次回の記録時に再度プッシュされます）: " + r.stderr)
